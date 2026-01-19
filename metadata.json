@@ -1,0 +1,7 @@
+{
+  "name": "정성텔레콤 - 배포1",
+  "description": "인천 만수동의 정성 텔레콤입니다. SKT, KT, U+ 통신 3사 모바일, 인터넷, TV 유무선 상품을 최고의 혜택으로 만나보세요.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
